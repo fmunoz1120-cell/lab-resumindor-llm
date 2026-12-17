@@ -1,5 +1,5 @@
 {
-  "name": "laboratorio-3",
+  "name": "lab-resumidor-llm",
   "version": "1.0.0",
   "description": "",
   "main": "src/resumir.ts",
